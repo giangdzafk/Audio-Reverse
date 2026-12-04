@@ -93,8 +93,6 @@
         android:visibility="gone"
         android:focusable="true"
         android:orientation="vertical">
-
-
         <androidx.appcompat.widget.AppCompatImageView
             android:id="@+id/imgWelcome"
             android:layout_width="match_parent"
@@ -150,7 +148,6 @@
                     android:textColor="@color/white"
                     android:textSize="16sp" />
             </FrameLayout>
-
         </LinearLayout>
     </androidx.constraintlayout.widget.ConstraintLayout>
 </androidx.constraintlayout.widget.ConstraintLayout>

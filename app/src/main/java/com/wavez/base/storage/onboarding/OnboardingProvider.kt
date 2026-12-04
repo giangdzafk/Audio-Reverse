@@ -10,14 +10,14 @@ object OnboardingProvider {
 
     val ONBOARD_02 = BoardingData(
         index = 2,
-        imageID = R.drawable.img_ob_2,
+        imageID = R.drawable.img_onb_record_reverse,
         labelID = R.string.title_onb_1,
         desID = R.string.content_onb_1,
     )
 
     val ONBOARD_03 = BoardingData(
         index = 3,
-        imageID = R.drawable.img_ob_3,
+        imageID = R.drawable.img_onb_mic,
         labelID = R.string.title_onb_2,
         desID = R.string.content_onb_2,
     )

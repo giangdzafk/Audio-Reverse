@@ -42,10 +42,10 @@
     <string name="get_started">Get Started</string>
     <string name="welcome">Welcome to</string>
     <string name="next">Next</string>
-    <string name="title_onb_1">Watch Everything</string>
-    <string name="content_onb_1"> Access live TV, sports, movies, and cartoons anytime, anywhere.</string>
-    <string name="title_onb_2">Build Your Playlist</string>
-    <string name="content_onb_2">Add channels you love and watch them anytime, instantly.</string>
+    <string name="title_onb_1">Record and reverse</string>
+    <string name="content_onb_1"> Record any sound and turn it backward.</string>
+    <string name="title_onb_2">Mic on, brain off</string>
+    <string name="content_onb_2">Just record something and let the fun begin.</string>
     <string name="habit_1">Word guess</string>
     <string name="habit_2">Prank friends</string>
     <string name="habit_3">Reverse song</string>

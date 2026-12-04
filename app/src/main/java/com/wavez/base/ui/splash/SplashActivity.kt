@@ -10,13 +10,11 @@ import android.view.ViewGroup
 import androidx.activity.viewModels
 import androidx.core.view.isVisible
 import androidx.lifecycle.lifecycleScope
-import com.bumptech.glide.Glide
 import com.wavez.admob.Gdpr
 import com.wavez.admob.GoogleMobileAdsConsentManager
 import com.wavez.admob.NativeAdViewModel
 import com.wavez.admob.interstitial_ads.AdInterstitialSplashManager
 import com.wavez.admob.native_ads.event.NativeAdPosition
-import com.wavez.base.R
 import com.wavez.base.ads.Ads
 import com.wavez.base.ads.AppRemoteConfig
 import com.wavez.base.base.BaseActivity
@@ -82,12 +80,9 @@ class SplashActivity : BaseActivity<ActivitySplashBinding>() {
         super.initConfig(savedInstanceState)
         sharedPref.countRate += 1
         sharedPref.isDevMode = DeviceUtils.isDevEnvironment(this)
-        Glide.with(this).load(R.drawable.bg_splash).centerCrop().into(binding.ivBg)
         appRemoteConfig.fetchRemoteConfig { remoteConfigReady.complete(Unit) }
         // /cc: tắt quảng cáo thì ẩn luôn dòng "This action may contain ads"
         binding.tvThisActionAds.isVisible = Ads.ENABLED && !sharedPref.isVip
-        Glide.with(this).load(R.drawable.logo_app).placeholder(R.drawable.logo_app)
-            .into(binding.ivApp)
         getInstanceGdpr()
     }
 

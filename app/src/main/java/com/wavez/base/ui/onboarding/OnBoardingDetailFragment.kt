@@ -84,7 +84,6 @@ class OnBoardingDetailFragment : BaseFragment<FragmentOnBoardingDetailBinding>()
         binding.btnNext.setOnClickListener {
             nextScreen()
         }
-
         binding.btnGetStarted.setOnClickListener {
             FirebaseControlLogEvent.logEvent(AppEvent.WELCOME_CLICK)
             nextScreen()

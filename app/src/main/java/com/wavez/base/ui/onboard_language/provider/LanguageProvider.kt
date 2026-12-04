@@ -125,48 +125,7 @@ class LanguageProvider @Inject constructor(
     fun getLanguages(deviceLanguage: String): LanguageListResult {
         val deviceLangLower = deviceLanguage.lowercase()
 
-        val isIn70List = localeTranslateDefaults.contains(deviceLangLower)
-        val deviceSupported = supportedLanguages.find { it.code == deviceLangLower }
-        val english = supportedLanguages.find { it.code == "en" }
-
-        return when {
-
-            // ⭐ RULE 1 — Device ∈ 70 list && not supported → show Device Default
-            isIn70List && deviceSupported == null -> {
-                val deviceDefault = createDeviceDefaultLanguage(deviceLangLower)
-                LanguageListResult(
-                    listOf(deviceDefault) + supportedLanguages
-                )
-            }
-
-            // ⭐ RULE 2 — Device ∈ supportedLanguages → device first, english second
-            deviceSupported != null -> {
-                val others = supportedLanguages.filter {
-                    it.code != deviceLangLower && it.code != "en"
-                }
-
-                val finalList = buildList {
-                    add(deviceSupported)   // thêm device language
-                    if (english != null && deviceSupported.code != "en") {
-                        add(english)       // chỉ thêm English nếu device không phải EN
-                    }
-                    addAll(others)
-                }
-
-
-                LanguageListResult(finalList)
-            }
-
-            // ⭐ RULE 3 — Not in 70 && not supported → English first (no Device Default)
-            else -> {
-                val others = supportedLanguages.filter { it.code != "en" }
-
-                val finalList = if (english != null) listOf(english) + others
-                else supportedLanguages
-
-                LanguageListResult(finalList)
-            }
-        }
+        return LanguageListResult(listOf(createDeviceDefaultLanguage(deviceLangLower)) + supportedLanguages)
     }
 
     fun getLanguageByCode(code: String): Language {

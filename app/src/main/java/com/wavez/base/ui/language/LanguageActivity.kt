@@ -32,7 +32,7 @@ class LanguageActivity : BaseActivity<ActivityLanguageBinding>() {
     override fun initConfig(savedInstanceState: Bundle?) {
         super.initConfig(savedInstanceState)
         initAdapter()
-        binding.toolbar.btnSave.isSelected = true
+        binding.toolbar.btnNext.isSelected = true
         viewModel.getUiLanguages()
         binding.viewNative.gone()
     }
@@ -69,7 +69,7 @@ class LanguageActivity : BaseActivity<ActivityLanguageBinding>() {
         binding.toolbar.btnBack.setOnClickListener {
             finish()
         }
-        binding.toolbar.btnSave.setOnClickListener {
+        binding.toolbar.btnNext.setOnClickListener {
             viewModel.saveConfig()
             startActivity(HomeActivity.newIntent(this, true))
             finishAffinity()

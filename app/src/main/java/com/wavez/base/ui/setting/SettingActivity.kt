@@ -36,7 +36,7 @@ class SettingActivity : BaseActivity<ActivitySettingBinding>() {
 
     override fun initConfig(savedInstanceState: Bundle?) {
         super.initConfig(savedInstanceState)
-        binding.toolbar.btnSave.gone()
+        binding.toolbar.btnNext.gone()
         binding.toolbar.tvTitle.text = getString(R.string.setting)
         binding.btnRate.visibility = if (sharedPref.hasUserRated) View.GONE else View.VISIBLE
 

@@ -51,7 +51,7 @@
             android:textColor="@color/ac_text_next"
             android:textSize="16sp"
             android:fontFamily="@font/quicksand_bold_700"
-            android:padding="12sp"
+            android:padding="12dp"
             android:background="?selectableItemBackground"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintStart_toStartOf="parent"

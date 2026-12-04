@@ -38,7 +38,7 @@ class FeedbackActivity : BaseActivity<ActivityFeedbackBinding>() {
     override fun initConfig(savedInstanceState: Bundle?) {
         super.initConfig(savedInstanceState)
         fromRate = intent.getBooleanExtra(FROM_RATE, false)
-        binding.toolbar.btnSave.gone()
+        binding.toolbar.btnNext.gone()
         binding.toolbar.tvTitle.text = getString(R.string.feedback)
         binding.edtFeedback.addTextChangedListener {
             updateSendButtonState()

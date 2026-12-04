@@ -99,7 +99,7 @@ class HomeActivity : BaseActivity<ActivityHomeBinding>() {
         }
 
         binding.toolbar.btnBack.gone()
-        binding.toolbar.btnSave.gone()
+        binding.toolbar.btnNext.gone()
         binding.toolbar.btnTutorial.gone()
         if (!sharedPref.isVip) binding.toolbar.btnPre.visible()
 

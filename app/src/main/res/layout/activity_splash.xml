@@ -3,7 +3,8 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
-    android:layout_height="match_parent">
+    android:layout_height="match_parent"
+    android:background="@color/white">
 
     <androidx.appcompat.widget.AppCompatImageView
         android:id="@+id/ivBg"
@@ -18,7 +19,7 @@
         android:layout_marginBottom="8dp"
         app:layout_constraintBottom_toTopOf="@id/tvNameApp"
         app:layout_constraintEnd_toEndOf="parent"
-        android:src="@drawable/logo_app"
+        android:src="@color/surface_s5"
         app:layout_constraintStart_toStartOf="parent"
         app:riv_corner_radius="16dp" />
 
@@ -32,6 +33,7 @@
         android:fontFamily="@font/quicksand_semi_bold_600"
         android:gravity="center"
         android:text="@string/app_name"
+        android:visibility="gone"
         android:textSize="24sp"
         app:layout_constraintBottom_toTopOf="@id/tvDes"
         app:layout_constraintEnd_toEndOf="parent"
@@ -49,20 +51,22 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
 
-    <com.airbnb.lottie.LottieAnimationView
+    <com.google.android.material.progressindicator.LinearProgressIndicator
         android:id="@+id/lottieSplash"
         android:layout_width="match_parent"
-        android:layout_height="24dp"
-        android:layout_marginHorizontal="32dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="80dp"
         android:layout_marginTop="12dp"
-        android:layout_marginBottom="16dp"
-        android:adjustViewBounds="true"
+        android:layout_marginBottom="48dp"
         app:layout_constraintBottom_toTopOf="@+id/banner_ads"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:lottie_autoPlay="true"
-        app:lottie_loop="true"
-        app:lottie_rawRes="@raw/loading" />
+        android:indeterminate="true"
+        app:indicatorColor="@color/surface_primary_med_em"
+        app:trackColor="@color/surface_s5"
+        app:trackCornerRadius="4dp"
+        app:trackThickness="6dp"
+        />
 
     <androidx.appcompat.widget.AppCompatTextView
         android:id="@+id/tvThisActionAds"

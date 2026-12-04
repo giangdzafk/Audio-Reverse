@@ -14,23 +14,17 @@ import com.wavez.base.ui.onboard_language.model.LanguageFlags
 class LanguageAdapter : BaseRecyclerViewAdapter<Language>() {
 
     companion object {
-
         private const val TYPE_ITEM = 1
 
     }
-
     var selectPosition = -1
-
     var selectedLanguageCode: String? = null
-
     var onSelected: ((Language) -> Unit)? = null
-
     @SuppressLint("NotifyDataSetChanged")
     fun onLanguageSelected(code: String) {
         selectedLanguageCode = code
         notifyDataSetChanged()
     }
-
     override fun bindViewHolder(holder: RecyclerView.ViewHolder, item: Language, position: Int) {
         if (holder is LanguageViewHolder) {
             holder.bind(item, position)
@@ -68,7 +62,7 @@ class LanguageAdapter : BaseRecyclerViewAdapter<Language>() {
             val flag = LanguageFlags.flag(data)
             binding.tvLanguage.text = flag
             binding.tvLanguage.visibility = if (flag.isEmpty()) View.GONE else View.VISIBLE
-            val selected = data.code == selectedLanguageCode || selectPosition == position
+            val selected = selectPosition == position
             binding.root.isSelected = selected
             binding.tvLanguageName.typeface = ResourcesCompat.getFont(
                 context, if(selected) R.font.quicksand_semi_bold_600 else R.font.quicksand_medium_500

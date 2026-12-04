@@ -143,7 +143,7 @@ class OnBoardingLanguageActivity : BaseActivity<ActivityLanguageBinding>() {
     }
 
     private fun initAdapter() {
-        binding.toolbar.btnSave.isSelected = false
+        binding.toolbar.btnNext.isSelected = false
         adapter = LanguageAdapter().apply {
             onSelected = {
                 if (!isSelectedLanguage) {
@@ -156,26 +156,26 @@ class OnBoardingLanguageActivity : BaseActivity<ActivityLanguageBinding>() {
                     showSetLanguageLoading()
                 }
                 viewModel.onLanguageChanged(it)
-                binding.toolbar.btnSave.isSelected = true
+                binding.toolbar.btnNext.isSelected = true
             }
         }
         binding.rvLanguage.adapter = adapter
     }
 
     private fun showSetLanguageLoading() {
-        binding.toolbar.btnSave.gone()
+        binding.toolbar.btnNext.gone()
         binding.toolbar.loadingSetLanguage.visible()
         lifecycleScope.launch {
             delay(SET_LANGUAGE_LOADING_DELAY.milliseconds)
             binding.toolbar.loadingSetLanguage.gone()
-            binding.toolbar.btnSave.visible()
+            binding.toolbar.btnNext.visible()
         }
     }
 
     private fun applySelectedLanguage() {
         viewModel.selectedUiLanguage.value?.let { bindSelectedLanguageInfo(it) }
         binding.layoutSelectLanguage.gone()
-        binding.toolbar.btnSave.gone()
+        binding.toolbar.btnNext.gone()
         binding.layoutApplyLanguage.visible()
         lifecycleScope.launch {
             delay(APPLY_LANGUAGE_DELAY.milliseconds)
