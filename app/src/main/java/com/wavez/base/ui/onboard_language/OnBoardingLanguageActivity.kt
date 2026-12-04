@@ -50,18 +50,18 @@ class OnBoardingLanguageActivity : BaseActivity<ActivityLanguageBinding>() {
 
     override fun initConfig(savedInstanceState: Bundle?) {
         super.initConfig(savedInstanceState)
+        binding.toolbar.tvTitle.setText(R.string.change_language)
         if (sharedPref.nativeLanguage1OnOff) {
             nativeAdViewModel.loadAd(NativeAdPosition.LANGUAGE)
         }
         initAdapter()
         binding.toolbar.btnBack.gone()
-        binding.toolbar.btnSave.gone()
         viewModel.getUiLanguages()
     }
 
     override fun initListener() {
         super.initListener()
-        binding.toolbar.btnSave.setOnClickListener {
+        binding.toolbar.btnNext.setOnClickListener {
             if (!isSelectedLanguage) {
                 showToast(R.string.please_select_your_language, Gravity.TOP)
                 return@setOnClickListener

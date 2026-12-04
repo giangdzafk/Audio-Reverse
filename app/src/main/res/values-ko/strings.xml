@@ -123,7 +123,7 @@
     <string name="install_now">지금 설치</string>
     <string name="channels">%1$d개의 채널</string>
     <string name="this_action_may_contain_ads">이 작업에는 광고가 포함될 수 있습니다.</string>
-    <string name="what_do_you_mainly_use_iptv_for">IPTV를 주로 어떤 용도로 사용하시나요?</string>
+    <string name="You_will_use_reverse_sound_to">IPTV를 주로 어떤 용도로 사용하시나요?</string>
     <string name="find_an_iptv_playlist_m3u_that_s_available_online">온라인에서 이용 가능한 IPTV 재생목록(M3U)을 찾아보세요.</string>
     <string name="title_1">M3U 소스 찾기</string>
     <string name="copy_the_playlist_link_or_download_the_m3u_file_to_your_device">재생 목록 링크를 복사하거나 M3U 파일을 장치에 다운로드하세요.</string>

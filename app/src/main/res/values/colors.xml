@@ -37,24 +37,24 @@
 
     <color name="outline_low_em">#FF3F444F</color>
     <color name="outline_med_em">#8C929C</color>
-    <color name="outline_secondary_high_em">#FF0ACDE3</color>
+    <color name="outline_secondary_high_em">#FF5B69FA</color>
     <color name="surface_danger_high_em">#FFFF6B5D</color>
     <color name="surface_danger_high_em_ver_2">#F03D3D</color>
-    <color name="surface_primary_med_em">#FF6F61FF</color>
-    <color name="surface_s1">#FF0A0A0A</color>
-    <color name="surface_s2">#FF151515</color>
-    <color name="surface_s3">#FF1A1A1A</color>
-    <color name="surface_s4">#FF242424</color>
-    <color name="surface_s5">#FF3F444F</color>
-    <color name="surface_secondary_high_em">#FF3EE6F9</color>
+    <color name="surface_primary_med_em">#FF5B69FA</color>
+    <color name="surface_s1">#FFF5F5FF</color>
+    <color name="surface_s2">#FFFFFFFF</color>
+    <color name="surface_s3">#FFFFFFFF</color>
+    <color name="surface_s4">#FFF4F6FA</color>
+    <color name="surface_s5">#FFDFE4FF</color>
+    <color name="surface_secondary_high_em">#FF5B69FA</color>
     <color name="surface_secondary_low_em_alpha">#330ACDE3</color>
     <color name="text_base_em">#FF5B616D</color>
     <color name="text_danger_high_em">#FFFF9A90</color>
     <color name="text_danger_med_em">#FF6B5D</color>
-    <color name="text_high_em">#FFF9F9FA</color>
-    <color name="text_low_em">#FFAFB3BB</color>
+    <color name="text_high_em">#050000</color>
+    <color name="text_low_em">#FF727786</color>
     <color name="text_low_em_ver_2">#AFB3BB</color>
-    <color name="text_med_em">#FFDDDFE4</color>
+    <color name="text_med_em">#FF414754</color>
     <color name="text_primary_high_em">#FFB5AEFF</color>
     <color name="text_primary_on_primary">#FFFFFFFF</color>
     <color name="text_secondary_high_em">#FF78F1FF</color>
@@ -72,4 +72,9 @@
     <color name="pen_goal">#338732</color>
     <color name="pen_miss">#DF2917</color>
     <color name="pen_default">#FFFFFF</color>
+    <color name="card">#FFFFFFFF</color>
+    <color name="primary_soft">#FFEBEDFF</color>
+    <color name="primary">#FF5C6BF8</color>
+    <color name="item_bg">#FFF2F3FB</color>
+    <color name="danger">#FFF0443A</color>
 </resources>

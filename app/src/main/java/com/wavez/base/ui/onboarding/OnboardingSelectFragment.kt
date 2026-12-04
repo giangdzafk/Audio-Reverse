@@ -4,7 +4,6 @@ import android.os.Bundle
 import android.view.Gravity
 import android.view.View
 import androidx.fragment.app.viewModels
-import com.bumptech.glide.Glide
 import com.wavez.admob.NativeAdViewModel
 import com.wavez.admob.native_ads.NativeDisplayController2
 import com.wavez.admob.native_ads.event.NativeAdPosition
@@ -44,7 +43,7 @@ class OnboardingSelectFragment : BaseFragment<FragmentChooseFeatureBinding>() {
 
     override fun initConfig(view: View, savedInstanceState: Bundle?) {
         super.initConfig(view, savedInstanceState)
-        Glide.with(requireContext()).load(R.drawable.bg_app).centerCrop().into(binding.bgApp)
+        // /cc: bỏ dòng Glide vẽ ảnh bg_app, vì nền trắng đã đặt trong fragment_choose_feature.xml
         // Load & show: chỉ request native khi màn hình thật sự hiển thị (tăng show rate)
         if (sharedPref.nativeOnboarding1OnOff) {
             nativeAdViewModel.loadAd(NativeAdPosition.ONBOARDING_1)

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- /cc: nền của một dòng ngôn ngữ, tự đổi màu khi dòng được chọn -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Đang chọn: #DFE4FF -->
+    <item android:state_selected="true">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/surface_s5" />
+            <corners android:radius="16dp" />
+        </shape>
+    </item>
+
+    <!-- Mặc định: #F4F6FA -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/surface_s4" />
+            <corners android:radius="16dp" />
+        </shape>
+    </item>
+
+</selector>

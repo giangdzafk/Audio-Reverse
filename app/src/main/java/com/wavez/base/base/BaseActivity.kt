@@ -104,7 +104,8 @@ abstract class BaseActivity<T : ViewBinding> : AppCompatActivity(),
 
     protected val premiumViewModel by viewModels<PremiumViewModel>()
 
-    open val ignoreNetworkState = false
+    /*cc*/
+    open val ignoreNetworkState = true
 
     open val triggerHasConnection = true
 
@@ -169,8 +170,9 @@ abstract class BaseActivity<T : ViewBinding> : AppCompatActivity(),
                 }
             },
         )
+        /*cc*/
         enableEdgeToEdge(
-            statusBarStyle = SystemBarStyle.dark(Color.BLACK)
+            statusBarStyle = SystemBarStyle.light(Color.TRANSPARENT, Color.TRANSPARENT)
         )
         if (registerEventBus) EventBus.getDefault().register(this)
         setContentView(binding.root)
@@ -186,8 +188,7 @@ abstract class BaseActivity<T : ViewBinding> : AppCompatActivity(),
             // descendant views (e.g. search-empty states) can react to keyboard visibility.
             WindowInsetsCompat.Builder(insets).setInsets(barsType, Insets.NONE).build()
         }
-        WindowCompat.getInsetsController(window, window.decorView).isAppearanceLightStatusBars =
-            false
+        WindowCompat.getInsetsController(window, window.decorView).isAppearanceLightStatusBars = true
         hideNavigationButton(window)
         initView(savedInstanceState)
         initConfig(savedInstanceState)

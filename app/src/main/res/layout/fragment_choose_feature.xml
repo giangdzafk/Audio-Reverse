@@ -1,19 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- /cc: nền trắng đặt ở thẻ ngoài cùng, bỏ ảnh nền bgApp -->
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="@color/white"
     android:clickable="true"
     android:focusable="true">
-
-    <androidx.appcompat.widget.AppCompatImageView
-        android:id="@+id/bgApp"
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:scaleType="centerCrop"
-        android:src="@drawable/bg_app" />
 
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/rcvHabits"
@@ -25,7 +20,7 @@
         app:layoutManager="androidx.recyclerview.widget.GridLayoutManager"
         app:layout_constraintBottom_toTopOf="@+id/tvTitle"
         app:layout_constraintTop_toTopOf="parent"
-        app:spanCount="3"
+        app:spanCount="2"
         tools:listitem="@layout/item_habits" />
 
 
@@ -36,13 +31,13 @@
         android:layout_marginHorizontal="40dp"
         android:layout_marginTop="16dp"
         android:layout_marginBottom="8dp"
+        android:textStyle="bold"
         android:fontFamily="@font/quicksand_medium_500"
-        android:text="@string/what_do_you_mainly_use_iptv_for"
+        android:text="@string/You_will_use_reverse_sound_to"
         android:textAlignment="center"
         android:textColor="@color/text_high_em"
         android:textSize="18sp"
         app:layout_constraintBottom_toTopOf="@+id/btnNext" />
-
 
     <androidx.appcompat.widget.AppCompatTextView
         android:id="@+id/btnNext"
@@ -50,14 +45,16 @@
         android:layout_height="wrap_content"
         android:layout_marginHorizontal="16dp"
         android:layout_marginBottom="16dp"
-        android:background="@drawable/ac_bg_btn"
         android:fontFamily="@font/quicksand_semi_bold_600"
-        android:gravity="center"
+        android:gravity="end"
         android:padding="12dp"
         android:text="@string/next"
-        android:textColor="@color/ac_text"
+        android:textColor="@color/ac_text_next"
         android:textSize="16sp"
-        app:layout_constraintBottom_toTopOf="@id/adsBottom" />
+        app:layout_constraintBottom_toTopOf="@id/adsBottom"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent" />
 
     <com.wavez.admob.native_ads.template.NativeTemplate
         android:id="@+id/adsBottom"

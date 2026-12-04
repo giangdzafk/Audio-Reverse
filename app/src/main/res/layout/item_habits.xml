@@ -32,7 +32,7 @@
         android:layout_marginTop="4dp"
         android:fontFamily="@font/quicksand_medium_500"
         android:textAlignment="center"
-        android:textColor="@color/white"
+        android:textColor="@color/text_high_em"
         android:lines="1"
         android:maxLines="1"
         android:textSize="14sp"

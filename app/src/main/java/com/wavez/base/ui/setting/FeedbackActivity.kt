@@ -10,7 +10,7 @@ import android.view.inputmethod.EditorInfo
 import android.view.inputmethod.InputMethodManager
 import androidx.core.net.toUri
 import androidx.core.widget.addTextChangedListener
-import com.tiktok.BuildConfig
+import com.wavez.base.BuildConfig
 import com.wavez.base.R
 import com.wavez.base.base.BaseActivity
 import com.wavez.base.databinding.ActivityFeedbackBinding

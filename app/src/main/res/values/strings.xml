@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Reverse Audio</string>
+    <string name="app_name" translatable="false">Reverse Audio</string>
     <string name="lan_english_na" translatable="false">English</string>
     <string name="lan_spanish_na" translatable="false">Español</string>
     <string name="lan_german_na" translatable="false">Deutsch</string>
@@ -46,10 +46,10 @@
     <string name="content_onb_1"> Access live TV, sports, movies, and cartoons anytime, anywhere.</string>
     <string name="title_onb_2">Build Your Playlist</string>
     <string name="content_onb_2">Add channels you love and watch them anytime, instantly.</string>
-    <string name="habit_1">Live TV</string>
-    <string name="habit_2">Movies</string>
-    <string name="habit_3">Sport</string>
-    <string name="habit_4">News</string>
+    <string name="habit_1">Word guess</string>
+    <string name="habit_2">Prank friends</string>
+    <string name="habit_3">Reverse song</string>
+    <string name="habit_4">Funny clip</string>
     <string name="habit_5">Family</string>
     <string name="habit_6">Entertainment</string>
     <string name="feedback">Feedback</string>
@@ -97,7 +97,7 @@
     <string name="install_now">Install now</string>
     <string name="channels">%1$d channels</string>
     <string name="this_action_may_contain_ads">This action may contain ads</string>
-    <string name="what_do_you_mainly_use_iptv_for">What do you mainly use IPTV for?</string>
+    <string name="You_will_use_reverse_sound_to">You\'ll use reversed sound to&#8230;</string>
     <string name="find_an_iptv_playlist_m3u_that_s_available_online">Find an IPTV playlist (M3U) that’s available online.</string>
     <string name="title_1">Locate an M3U Source</string>
     <string name="copy_the_playlist_link_or_download_the_m3u_file_to_your_device">Copy the playlist link or download the M3U file to your device.</string>
@@ -355,8 +355,17 @@
     <string name="reminder_playlist_ready_title">Everything\'s ready! ✅</string>
     <string name="reminder_playlist_ready_body">Tap to watch your favourite channel.</string>
     <string name="how_to_add_xtream_profile"><u>How to add Xtream Profile</u></string>
-    <string name="applying">Applying…</string>
-    <string name="device_default">Predeterminado del dispositivo</string>
+    <string name="applying" translatable="false">Applying…</string>
+    <string name="device_default" translatable="false">Device default</string>
+    <string name="delete_confirm" translatable="false">Are you sure you want to delete ?</string>
+
+    <string name="yes" translatable="false">Yes</string>
+    <string name="rename" translatable="false">Rename</string>
+    <string name="new_name" translatable="false">New name</string>
+    <string name="name_exists" translatable="false">This name already exists</string>
+    <string name="no" translatable="false">No</string>
+    <string name="change_language" translatable="false">Change Language</string>
+
 
 
 </resources>

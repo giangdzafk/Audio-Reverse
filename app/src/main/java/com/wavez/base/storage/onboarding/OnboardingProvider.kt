@@ -23,12 +23,11 @@ object OnboardingProvider {
     )
 
     private val habits = listOf<Habits>(
-        Habits(1, R.string.habit_1, R.drawable.img_habit_1, "Live TV"),
-        Habits(2, R.string.habit_2, R.drawable.img_habit_2, "Movies"),
-        Habits(3, R.string.habit_3, R.drawable.img_habit_3, "Sport"),
-        Habits(4, R.string.habit_4, R.drawable.img_habit_4, "News"),
-        Habits(4, R.string.habit_5, R.drawable.img_habit_5, "Family"),
-        Habits(4, R.string.habit_6, R.drawable.img_habit_6, "Entertainment"),
+        Habits(1, R.string.habit_1, R.drawable.img_use_word_guess, "Word guess"),
+        Habits(2, R.string.habit_2, R.drawable.img_use_prank_friends, "Prank friend"),
+        Habits(3, R.string.habit_3, R.drawable.img_use_reverse_song, "Reverse song"),
+        Habits(4, R.string.habit_4, R.drawable.img_use_funny_clip, "Funny clip")
+
     )
 
     fun getHabits(): List<Habits> = habits
